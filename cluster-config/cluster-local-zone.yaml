@@ -18,6 +18,7 @@ vpc:
   clusterEndpoints:
     privateAccess: true
     publicAccess: true
+  controlPlaneOnPrivateSubnets: true
   manageSharedNodeSecurityGroupRules: true
   nat:
     gateway: HighlyAvailable
