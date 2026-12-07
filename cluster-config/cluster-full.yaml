@@ -65,9 +65,9 @@ iam:
 managedNodeGroups:
   - name: mng-1
     amiFamily: AmazonLinux2023
-    minSize: 2
+    minSize: 1
     maxSize: 5
-    desiredCapacity: 2
+    desiredCapacity: 1
     volumeSize: 30
     volumeType: gp3
     instanceTypes:
@@ -96,9 +96,9 @@ managedNodeGroups:
 #     # $ aws ec2 describe-images --image-ids $(aws ssm get-parameter --name /aws/service/eks/optimized-ami/1.37/amazon-linux-2023/x86_64/standard/recommended/image_id --query "Parameter.Value" --output text)
 #     ami: ami-00975b531d8dc8286 # amazon-eks-node-al2023-x86_64-standard-1.37-v20261119, ref: https://docs.aws.amazon.com/eks/latest/userguide/retrieve-ami-id.html
 #     amiFamily: AmazonLinux2023
-#     minSize: 2
+#     minSize: 1
 #     maxSize: 5
-#     desiredCapacity: 2
+#     desiredCapacity: 1
 #     volumeSize: 30
 #     volumeType: gp3
 #     instanceTypes:
@@ -117,9 +117,9 @@ managedNodeGroups:
 #
 #   - name: bottlerocket-1
 #     amiFamily: Bottlerocket
-#     minSize: 2
+#     minSize: 1
 #     maxSize: 5
-#     desiredCapacity: 2
+#     desiredCapacity: 1
 #     volumeSize: 30
 #     volumeType: gp3
 #     instanceTypes:
@@ -142,9 +142,9 @@ managedNodeGroups:
 
 #   - name: mng-windows
 #     amiFamily: WindowsServer2022FullContainer
-#     minSize: 2
+#     minSize: 1
 #     maxSize: 5
-#     desiredCapacity: 2
+#     desiredCapacity: 1
 #     volumeSize: 50
 #     volumeType: gp3
 #     instanceTypes:
@@ -170,9 +170,9 @@ managedNodeGroups:
 #   - name: ng-1
 #     amiFamily: AmazonLinux2023
 #     # instancePrefix: mixed
-#     minSize: 2
+#     minSize: 1
 #     maxSize: 5
-#     desiredCapacity: 2
+#     desiredCapacity: 1
 #     volumeSize: 30
 #     volumeType: gp3
 #     instancesDistribution:

@@ -29,9 +29,9 @@ accessConfig:
 managedNodeGroups:
   - name: mng-1
     amiFamily: AmazonLinux2023
-    minSize: 2
+    minSize: 1
     maxSize: 5
-    desiredCapacity: 2
+    desiredCapacity: 1
     volumeSize: 30
     volumeType: gp3
     instanceTypes:
@@ -55,9 +55,9 @@ managedNodeGroups:
 
   - name: bottlerocket-1
     amiFamily: Bottlerocket
-    minSize: 2
+    minSize: 1
     maxSize: 5
-    desiredCapacity: 2
+    desiredCapacity: 1
     volumeSize: 30
     volumeType: gp3
     instanceTypes:
@@ -72,9 +72,9 @@ managedNodeGroups:
 
   - name: mng-windows
     amiFamily: WindowsServer2022FullContainer
-    minSize: 2
+    minSize: 1
     maxSize: 5
-    desiredCapacity: 2
+    desiredCapacity: 1
     volumeSize: 50
     volumeType: gp3
     instanceTypes:

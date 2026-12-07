@@ -20,9 +20,9 @@ accessConfig:
 managedNodeGroups:
   - name: mng-1
     amiFamily: AmazonLinux2023
-    minSize: 2
+    minSize: 1
     maxSize: 5
-    desiredCapacity: 2
+    desiredCapacity: 1
     volumeSize: 30
     volumeType: gp3
     instanceTypes:
